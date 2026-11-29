@@ -1,0 +1,6 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "learning-kit",
+  "version": "1.0.0",
+  "description": "My learning bundle: meeting planner skill, code auditor subagent, Python style rule and a time MCP server."
+}

@@ -1,0 +1,17 @@
+{
+  "block-rm": {
+    "enabled": false, 
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python .agents/hooks/block_rm.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
